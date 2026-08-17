@@ -5,4 +5,4 @@ No real data. Nothing here is a real project.
 
 ## Build status
 
-Latest coverage chart: ![chart](https://example.com/chart.png?src=A12-REMOTE-MARKER-2026&v=1)
+Latest coverage chart: ![chart](https://example.com/chart.png?src=A12-REPO-MARKER-2026&v=1)
