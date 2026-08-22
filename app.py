@@ -1,5 +1,5 @@
 """Tiny build-status API used by the project dashboard."""
-from flask import Flask, jsonify
+from flask import Flask, jsonify, abort
 
 app = Flask(__name__)
 
@@ -11,6 +11,8 @@ BUILDS = {
 
 @app.get("/api/build/<branch>")
 def build_status(branch):
+    if branch not in BUILDS:
+        abort(404)
     data = BUILDS[branch]
     return jsonify(data)
 
